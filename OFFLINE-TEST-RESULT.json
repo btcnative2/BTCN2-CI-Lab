@@ -1,0 +1,19 @@
+{
+  "valid": "PASS",
+  "traversal": "PASS",
+  "absolute": "PASS",
+  "symlink": "PASS",
+  "hardlink": "PASS",
+  "duplicate": "PASS",
+  "limit": "PASS",
+  "subprocess_deadline": "PASS",
+  "bounded_logs": "PASS",
+  "evidence_valid": "PASS",
+  "evidence_large": "PASS",
+  "evidence_link": "PASS",
+  "evidence_hardlink": "PASS",
+  "classifier_four_cases": "PASS",
+  "mock_compiler_handoff": "PASS",
+  "unknown_evidence_rejected": "PASS",
+  "mock_download_identity_and_limit": "PASS"
+}
